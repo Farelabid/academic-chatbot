@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+chatbot/
+.venv/
+
+# Byte-compiled / Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated / runtime data
+cache/
+logs/
+evaluation/
+simulation_logs/
+
+# ML models (download via save_model.py or setup.py)
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+2025-03-20 19:16:04,014 - INFO - Initializing document store
+2025-03-20 19:16:04,174 - INFO - Loaded 35 document pages from cache in 0.15 seconds.
+2025-03-20 19:16:04,175 - INFO - Using 74 cached chunks.
+2025-03-20 19:16:04,328 - INFO - Created BM25 index for 74 documents
+2025-03-20 19:16:04,328 - INFO - Initializing chatbot
+2025-03-20 19:16:06,472 - INFO - System initialized in 18.20 seconds
+2025-03-20 19:20:20,629 - INFO - Initializing document store
+2025-03-20 19:20:20,778 - INFO - Loaded 35 document pages from cache in 0.14 seconds.
+2025-03-20 19:20:20,780 - INFO - Using 74 cached chunks.
+2025-03-20 19:20:20,984 - INFO - Created BM25 index for 74 documents
+2025-03-20 19:20:20,984 - INFO - Initializing chatbot
+2025-03-20 19:20:23,064 - INFO - System initialized in 5.09 seconds
+2025-03-20 19:28:36,166 - INFO - Initializing document store
+2025-03-20 19:28:36,175 - INFO - Loaded 35 document pages from cache in lazy mode.
+2025-03-20 19:28:36,513 - INFO - Created BM25 index for 74 documents
+2025-03-20 19:28:36,514 - INFO - Initializing chatbot
+2025-03-20 19:28:38,579 - INFO - System initialized in 5.11 seconds
+2025-03-20 19:33:03,405 - INFO - Initializing document store
+2025-03-20 19:33:03,413 - INFO - Initializing chatbot
+2025-03-20 19:33:05,610 - INFO - System initialized in 4.83 seconds
