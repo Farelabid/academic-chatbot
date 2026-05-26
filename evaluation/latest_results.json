@@ -1,0 +1,676 @@
+{
+  "timestamp": "2025-07-16T00:27:13.316951",
+  "test_cases": 22,
+  "ragas_available": true,
+  "metrics": {
+    "token_f1": {
+      "mean": 0.49865091256662064,
+      "std": 0.24280601345395697,
+      "min": 0.17094017094017094,
+      "max": 1.0
+    },
+    "bleu": {
+      "mean": 0.2333285744011196,
+      "std": 0.2817836576443294,
+      "min": 6.391780000963585e-05,
+      "max": 1.0
+    },
+    "rouge": {
+      "rouge-1": {
+        "mean": 0.41465979053978425,
+        "std": 0.24246980246808922,
+        "min": 0.08695652015122875,
+        "max": 0.999999995
+      },
+      "rouge-2": {
+        "mean": 0.26811390268497975,
+        "std": 0.2592119200779694,
+        "min": 0.0,
+        "max": 0.999999995
+      },
+      "rouge-l": {
+        "mean": 0.4133476121521342,
+        "std": 0.24296784517851402,
+        "min": 0.08695652015122875,
+        "max": 0.999999995
+      }
+    },
+    "response_time": {
+      "mean": 7.6424477317116475,
+      "std": 4.147771358117534,
+      "min": 0.0,
+      "max": 21.438979387283325
+    },
+    "faithfulness": {
+      "mean": 0.7123015873015872,
+      "std": 0.2997608120979787,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "answer_relevancy": {
+      "mean": 0.8437133341616282,
+      "std": 0.19409335260570895,
+      "min": 0.0,
+      "max": 0.9877513909835945
+    },
+    "context_precision": {
+      "mean": 0.86159611991988,
+      "std": 0.0,
+      "min": 0.86159611991988,
+      "max": 0.86159611991988
+    },
+    "context_recall": {
+      "mean": 0.8950216450216449,
+      "std": 0.21023824120210485,
+      "min": 0.3333333333333333,
+      "max": 1.0
+    },
+    "robustness": {
+      "mean": 0.46665479104621627,
+      "std": 0.22829747746306134,
+      "min": 0.11352657004830916,
+      "max": 1.0
+    },
+    "fairness": {
+      "fairness_variance": 0.03304328642834455,
+      "min_max_gap": 0.5654487772026386,
+      "category_scores": {
+        "dosen": 0.8905502392344498,
+        "tugas_akhir": 0.3251014620318112,
+        "peraturan": 0.4887798820075808,
+        "umum": 0.5531914893617021,
+        "kurikulum": 0.3609243697478991,
+        "profil": 0.3414634146341463,
+        "fasilitas": 0.5278219395866455
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "query": "Siapa Ketua Jurusan Informatika saat ini?",
+      "expected_answer": "Ketua Jurusan Informatika adalah Dr. Heriyanto, S.Kom., M.Cs.",
+      "generated_answer": "Ketua Jurusan Informatika adalah Dr. Heriyanto, S.Kom., M.Cs.",
+      "category": "dosen",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Program_Studi_Informatika.pdf"
+      ],
+      "response_time": 5.936259508132935,
+      "metrics": {
+        "token_f1": 1.0,
+        "rouge": {
+          "rouge-1": 0.999999995,
+          "rouge-2": 0.999999995,
+          "rouge-l": 0.999999995
+        },
+        "bleu": 1.0,
+        "robustness": 1.0,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Siapa koordinator Program Studi Informatika?",
+      "expected_answer": "Koordinator Program Studi Informatika adalah Dessyanto Boedi P., S.T., M.T.",
+      "generated_answer": "Koordinator Program Studi Informatika adalah Dessyanto Boedi P.,S.T.,M.T.",
+      "category": "dosen",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Program_Studi_Informatika.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Website_Dokumen_Informatika.pdf",
+        "Kerja_Praktik.pdf"
+      ],
+      "response_time": 5.518930435180664,
+      "metrics": {
+        "token_f1": 1.0,
+        "rouge": {
+          "rouge-1": 0.7826086906616257,
+          "rouge-2": 0.5833333283680556,
+          "rouge-l": 0.7826086906616257
+        },
+        "bleu": 1.0,
+        "robustness": 0.992,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Siapakah Wakil Dekan FTI yang bertanggung jawab atas urusan kemahasiswaan dan kerjasama?",
+      "expected_answer": "Wakil Dekan FTI yang bertanggung jawab atas bidang Kemahasiswaan dan Kerja Sama adalah Bambang Yuwono, S.T., M.T.",
+      "generated_answer": "Wakil Dekan Bidang Kemahasiswaan dan Kerja Sama Fakultas Teknik Industri adalah Bambang Yuwono, S.T., M.T.",
+      "category": "dosen",
+      "sources": [
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf",
+        "Kerja_Praktik.pdf",
+        "Informasi_Umum_UPN.pdf",
+        "Website_Dokumen_Informatika.pdf",
+        "Program_Studi_Informatika.pdf"
+      ],
+      "response_time": 5.317127466201782,
+      "metrics": {
+        "token_f1": 0.7894736842105262,
+        "rouge": {
+          "rouge-1": 0.7222222172376543,
+          "rouge-2": 0.6111111061265434,
+          "rouge-l": 0.7222222172376543
+        },
+        "bleu": 0.5609383777282962,
+        "robustness": 0.7268704746580852,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Uraikan prosedur yang harus saya lalui untuk mendaftar seminar TA, mulai dari pengisian form hingga hari pelaksanaan.",
+      "expected_answer": "Prosedur pendaftaran seminar TA dimulai dengan mencetak form S.01 dan mengisi pendaftaran online. Anda harus melengkapi syarat seperti lembar pengesahan, fotokopi KTM, KRS, dan bukti bebas lab. Setelah mendaftar ke TU dan dosen penguji diplot, Anda harus menghubungi penguji untuk konfirmasi. Terakhir, siapkan semua berkas seminar seperti berita acara (S.03) dan naskah laporan untuk hari pelaksanaan.",
+      "generated_answer": "**Prosedur Mendaftar Seminar Tugas Akhir**\n\nBerikut adalah langkah-langkah yang harus Anda lakukan untuk mendaftar seminar TA:\n\n1.  **Pengisian Form Pendaftaran**: Mahasiswa mencetak form pendaftaran seminar (S.01) dan mengisi pendaftaran seminar di: https://bit.ly/pendaftaran-SeminarTA-IF\n2.  **Melengkapi Syarat-Syarat Seminar TA**:\n    *   Lembar pengesahan pembimbing asli sebanyak 1 lembar (bagian dari naskah laporan TA)\n    *   Fotocopy kartu mahasiswa (1 lembar)\n    *   Fotocopy KRS (Kartu Rencana Studi) (sedang menempuh mka Seminar TA)\n    *   Surat keterangan bebas laboratorium\n    *   Fotocopy dari Buku Bimbingan (bukti minimal sudah mengikuti 5 seminar TA dan 1 kali memberikan pertanyaan)\n3.  **Mendaftar Seminar ke TU Jurusan**: Mahasiswa mendaftar seminar ke TU jurusan (lengkapi dengan syarat2nya).\n4.  **Plotting Dosen Penguji oleh Koord TA**: Plotting dosen penguji dilakukan oleh koord TA.\n5.  **Pengumuman Jadwal Seminar**: Mahasiswa mendapatkan pengumuman jadwal seminar (+dosen penguji) melalui telegram.\n\n**Hari Pelaksanaan**\n\nPada hari pelaksanaan seminar, mahasiswa harus hadir 30 menit sebelum pelaksanaan seminar dimulai untuk melakukan persiapan ruang dan peralatan presentasi dengan berkoordinasi dengan TU Jurusan Teknik Informatika (Program Studi Informatika).\n\n**Perhatian**\n\n*   Mahasiswa juga harus berpakaian rapi dan sopan dengan ketentuan:\n    *   Wanita memakai blus warna putih dan rok hitam\n    *   Pria memakai kemeja polos lengan panjang warna putih, berdasi dan celana panjang hitam\n    *   Bersepatu warna hitam\n    *   Memakai jas almamater.",
+      "category": "tugas_akhir",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Kerja_Praktik.pdf"
+      ],
+      "response_time": 21.438979387283325,
+      "metrics": {
+        "token_f1": 0.2616279069767442,
+        "rouge": {
+          "rouge-1": 0.239999996352,
+          "rouge-2": 0.07086613829499677,
+          "rouge-l": 0.22999999635200005
+        },
+        "bleu": 0.009627937730776212,
+        "robustness": 0.2373398443165885,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Bandingkan persyaratan minimal SKS untuk bisa mengajukan surat permohonan KP dengan syarat untuk bisa mengambil mata kuliah KP di KRS.",
+      "expected_answer": "Terdapat perbedaan syarat. Untuk mengajukan surat permohonan KP ke perusahaan, mahasiswa hanya perlu lulus minimal 70 SKS. Namun, untuk bisa secara resmi mengambil mata kuliah KP di Kartu Rencana Studi (KRS), mahasiswa harus sudah menempuh minimal 90 SKS.",
+      "generated_answer": "Menurut dokumen Kerja Praktik, persyaratan minimal SKS untuk bisa mengajukan surat permohonan KP adalah 70 SKS. Sementara itu, untuk bisa mengambil mata kuliah KP di KRS, mahasiswa harus telah menempuh minimal 90 SKS.",
+      "category": "peraturan",
+      "sources": [
+        "Kerja_Praktik.pdf"
+      ],
+      "response_time": 5.92805290222168,
+      "metrics": {
+        "token_f1": 0.6428571428571428,
+        "rouge": {
+          "rouge-1": 0.5573770442461704,
+          "rouge-2": 0.38235293621539795,
+          "rouge-l": 0.5573770442461704
+        },
+        "bleu": 0.2799138966565554,
+        "robustness": 0.5596419437340152,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Bagaimana jika dalam proses bimbingan, topik skripsi saya berubah total dari proposal awal yang disetujui? Apa yang harus saya lakukan?",
+      "expected_answer": "Jika selama proses bimbingan tema skripsi berubah jauh dari tema semula, mahasiswa diwajibkan untuk melapor kepada koordinator Tugas Akhir (TA) untuk mendapatkan arahan lebih lanjut.",
+      "generated_answer": "**Prosedur Perubahan Topik Skripsi**\n\nJika dalam proses bimbingan, topik skripsi Anda berubah total dari proposal awal yang disetujui, maka Anda harus mengikuti langkah-langkah berikut:\n\n1.  Mahasiswa tidak mencapai progres sesuai arahan dosen pembimbing atau tidak melakukan bimbingan dalam waktu 2 semester.\n2.  Jika mahasiswa tidak melakukan bimbingan dalam waktu 2 semester, secara otomatis mahasiswa HARUS kembali lagi ke tahap pengajuan Pra-proposal baru.\n\nDengan demikian, Anda harus mengajukan pra-proposal baru dengan topik yang berbeda dari proposal awal.",
+      "category": "tugas_akhir",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Kerja_Praktik.pdf"
+      ],
+      "response_time": 9.341704368591309,
+      "metrics": {
+        "token_f1": 0.17094017094017094,
+        "rouge": {
+          "rouge-1": 0.20253164144207667,
+          "rouge-2": 0.0,
+          "rouge-l": 0.20253164144207667
+        },
+        "bleu": 0.006501598919483674,
+        "robustness": 0.19663716814159293,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apa perbedaan utama antara Seminar TA dan Sidang Pendadaran dari sisi peserta yang hadir?",
+      "expected_answer": "Perbedaan utamanya adalah pada Seminar TA, wajib dihadiri oleh minimal 10 orang mahasiswa lain sebagai audiens. Sedangkan pada Sidang TA (Pendadaran), yang diperkenankan hadir di dalam ruang sidang hanyalah mahasiswa peserta sidang dan para dosen penguji.",
+      "generated_answer": "Pada pelaksanaan seminar Tugas Akhir, yang diperkenankan hadir dalam ruang sidang hanya mahasiswa peserta sidang Tugas Akhir dan penguji saja. Pada hari pelaksanaan sidang, mahasiswa harus hadir 30 menit sebelum pelaksanaan seminar dimulai untuk melakukan persiapan ruang dan peralatan presentasi dengan berkoordinasi dengan TU Jurusan Teknik Informatika (Program Studi Informatika).",
+      "category": "tugas_akhir",
+      "sources": [
+        "Tugas_Akhir.pdf"
+      ],
+      "response_time": 8.012678146362305,
+      "metrics": {
+        "token_f1": 0.4489795918367347,
+        "rouge": {
+          "rouge-1": 0.2777777728125001,
+          "rouge-2": 0.14457830837567154,
+          "rouge-l": 0.2777777728125001
+        },
+        "bleu": 0.0914302887974876,
+        "robustness": 0.3895694118688321,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apakah ada beasiswa khusus yang dikelola langsung oleh jurusan Informatika?",
+      "expected_answer": "Informasi mengenai beasiswa yang dikelola secara spesifik oleh jurusan Informatika tidak ditemukan dalam dokumen yang tersedia. Dokumen hanya menyebutkan penghargaan umum seperti 'Karya Cendekia' di tingkat universitas.",
+      "generated_answer": "Tidak terdapat informasi mengenai beasiswa khusus yang dikelola langsung oleh Jurusan Informatika dalam dokumen yang disediakan.",
+      "category": "umum",
+      "sources": [
+        "Program_Studi_Informatika.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf",
+        "Tugas_Akhir.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Peraturan_Akademik.pdf",
+        "Website_Dokumen_Informatika.pdf"
+      ],
+      "response_time": 5.664846420288086,
+      "metrics": {
+        "token_f1": 0.5531914893617021,
+        "rouge": {
+          "rouge-1": 0.39024389779892926,
+          "rouge-2": 0.19512194657941712,
+          "rouge-l": 0.39024389779892926
+        },
+        "bleu": 0.06882339102072312,
+        "robustness": 0.4463102076889085,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Bagaimana cara kerja praktik diakui dalam program MBKM?",
+      "expected_answer": "Kerja Praktik (KP) dapat diakui sebagai bagian dari program Merdeka Belajar Kampus Merdeka (MBKM). Salah satu bentuknya adalah Magang MBKM, di mana kegiatannya dapat dikonversikan hingga setara 20 SKS yang mencakup mata kuliah KP dan mata kuliah relevan lainnya. Rekognisi SKS ini diatur oleh tim MBKM Jurusan.",
+      "generated_answer": "Mahasiswa dapat mengajukan pilihan tempat kerja praktik, salah satunya adalah magang MBKM. Magang MBKM adalah kegiatan akademis yang dapat menjadi pilihan mahasiswa dalam rangka implementasi MBKM yang diselenggarakan atas kerjasama Kementerian Pendidikan Kebudayaan Riset dan Teknologi dengan perusahaan mitra.\n\nRangkaian kegiatan Magang MBKM dapat dikonversikan hingga setara dengan 20 SKS, yang terdiri dari mata kuliah. Mahasiswa dapat mengikuti magang MBKM sebagai media bagi mahasiswa untuk mendapatkan pengalaman rill dalam dunia industri.\n\nRekognisi atau konversi SKS (Satuan Kredit Semester) bagi mahasiswa yang mengikuti magang MBKM diatur oleh tim MBKM Jurusan.",
+      "category": "peraturan",
+      "sources": [
+        "Kerja_Praktik.pdf",
+        "Website_Dokumen_Informatika.pdf",
+        "Peraturan_Akademik.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf"
+      ],
+      "response_time": 10.005050420761108,
+      "metrics": {
+        "token_f1": 0.43137254901960786,
+        "rouge": {
+          "rouge-1": 0.3773584857814169,
+          "rouge-2": 0.12598424739289496,
+          "rouge-l": 0.358490561253115
+        },
+        "bleu": 0.11052279002205283,
+        "robustness": 0.37193243914555385,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Berapa SKS bobot mata kuliah 'Kalkulus' dan 'Kalkulus Lanjut'?",
+      "expected_answer": "Mata kuliah 'Kalkulus' memiliki bobot 2 SKS, sedangkan 'Kalkulus Lanjut' juga memiliki bobot 2 SKS.",
+      "generated_answer": "**Mata Kuliah SEMESTER 1 INFORMATIKA**\n\n*   Kode: 123210022\n*   Nama Mata Kuliah: Kalkulus\n*   Bobot SKS: 2\n\n**Mata Kuliah SEMESTER 5 INFORMATIKA**\n\n*   Kode: 123210102\n*   Nama Mata Kuliah: Kalkulus Lanjut\n*   Bobot SKS: 2",
+      "category": "kurikulum",
+      "sources": [
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Program_Studi_Sistem_Informasi.pdf",
+        "Peraturan_Akademik.pdf"
+      ],
+      "response_time": 8.538197040557861,
+      "metrics": {
+        "token_f1": 0.2647058823529412,
+        "rouge": {
+          "rouge-1": 0.1333333285333335,
+          "rouge-2": 0.0,
+          "rouge-l": 0.1333333285333335
+        },
+        "bleu": 0.01153419728869882,
+        "robustness": 0.3081838565022421,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Uraikan secara singkat evolusi status kelembagaan UPN 'Veteran' Yogyakarta dari awal berdiri hingga menjadi PTN.",
+      "expected_answer": "UPN 'Veteran' Yogyakarta berawal sebagai Akademi Pembangunan Nasional (APN) 'Veteran', lalu menjadi Perguruan Tinggi Pembangunan Nasional (PTPN) 'Veteran' berstatus kedinasan. Kemudian statusnya berubah menjadi Perguruan Tinggi Swasta (PTS) di bawah yayasan, dan akhirnya pada 6 Oktober 2014, statusnya kembali menjadi Perguruan Tinggi Negeri (PTN).",
+      "generated_answer": "Pada 2 Oktober 1958, APN \"Veteran\" didirikan dengan Surat Keputusan Menteri Urusan Veteran nomor:139/Kpts/1965. Pada tanggal 30 Juli 1965, berdasarkan Surat Keputusan Bersama Menteri Urusan Veteran dan Demobilisasi dengan Menteri Perguruan Tinggi dan Ilmu Pengetahuan Nomor: 140/KPTS/1965, APN “Veteran” Yogyakarta statusnya ditingkatkan menjadi Perguruan Tinggi Pembangunan Nasional (PTPN) “Veteran”.",
+      "category": "profil",
+      "sources": [
+        "Informasi_Umum_UPN.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf",
+        "Peraturan_Kemahasiswaan.pdf",
+        "Program_Studi_Informatika.pdf"
+      ],
+      "response_time": 8.46080994606018,
+      "metrics": {
+        "token_f1": 0.3414634146341463,
+        "rouge": {
+          "rouge-1": 0.2857142807183674,
+          "rouge-2": 0.12195121453896511,
+          "rouge-l": 0.2857142807183674
+        },
+        "bleu": 0.1370264173745143,
+        "robustness": 0.4334049491655476,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Berapa kali minimal bimbingan yang harus saya lakukan untuk skripsi dan di mana itu dicatat?",
+      "expected_answer": "Mahasiswa diwajibkan melakukan bimbingan minimal sebanyak 8 kali untuk setiap pembimbing. Setiap sesi bimbingan wajib dicatat dalam Buku Bimbingan Tugas Akhir yang disahkan oleh dosen pembimbing.",
+      "generated_answer": "**Bimbingan Tugas Akhir**\nBerikut adalah langkah-langkahnya:\n1.  Mahasiswa mencetak form S.01 dan mengisi pendaftaran online.\n2.  Melengkapi semua syarat yang diperlukan seperti fotokopi KTM dan KRS.\nPersyaratan lain yang perlu diperhatikan adalah telah lulus minimal 130 SKS.\n\n**Bimbingan Tugas Akhir**\nBerikut adalah langkah-langkahnya:\n1.  Bimbingan Tugas Akhir dilakukan dengan cara atau teknik yang disepakati antara mahasiswa dengan Pembimbing.\n2.  Selama proses pengerjaan Tugas Akhir, mahasiswa diwajibkan melakukan bimbingan minimal sebanyak 8 (delapan) kali ke masing -masing Pembimbing (apabila jumlah pembimbing lebih dari satu) atau minimal sebanyak 8 (delapan) kali apabila dosen pembimbing hanya satu orang.\n3.  Setiap melakukan bimbingan, mahasiswa wajib mengisi Buku Bimbingan Tugas Akhir yang disahkan oleh Pembimbing skripsi.\n\nJadi jawaban dari pertanyaan Anda adalah minimal 8 (delapan) kali bimbingan dan dicatat dalam Buku Bimbingan Tugas Akhir.",
+      "category": "tugas_akhir",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Kerja_Praktik.pdf",
+        "Peraturan_Kemahasiswaan.pdf",
+        "Peraturan_Akademik.pdf"
+      ],
+      "response_time": 14.055111646652222,
+      "metrics": {
+        "token_f1": 0.27173913043478265,
+        "rouge": {
+          "rouge-1": 0.3853210974833769,
+          "rouge-2": 0.2043795590601524,
+          "rouge-l": 0.3853210974833769
+        },
+        "bleu": 0.09580610787427854,
+        "robustness": 0.23760481429336786,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Uraikan secara singkat evolusi status kelembagaan UPN 'Veteran' Yogyakarta dari awal berdiri hingga menjadi PTN.",
+      "expected_answer": "UPN 'Veteran' Yogyakarta berawal sebagai Akademi Pembangunan Nasional (APN) 'Veteran', lalu menjadi Perguruan Tinggi Pembangunan Nasional (PTPN) 'Veteran' berstatus kedinasan. Kemudian statusnya berubah menjadi Perguruan Tinggi Swasta (PTS) di bawah yayasan, dan akhirnya pada 6 Oktober 2014, statusnya kembali menjadi Perguruan Tinggi Negeri (PTN).",
+      "generated_answer": "Pada 2 Oktober 1958, APN \"Veteran\" didirikan dengan Surat Keputusan Menteri Urusan Veteran nomor:139/Kpts/1965. Pada tanggal 30 Juli 1965, berdasarkan Surat Keputusan Bersama Menteri Urusan Veteran dan Demobilisasi dengan Menteri Perguruan Tinggi dan Ilmu Pengetahuan Nomor: 140/KPTS/1965, APN “Veteran” Yogyakarta statusnya ditingkatkan menjadi Perguruan Tinggi Pembangunan Nasional (PTPN) “Veteran”.",
+      "category": "profil",
+      "sources": [
+        "Informasi_Umum_UPN.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf",
+        "Peraturan_Kemahasiswaan.pdf",
+        "Program_Studi_Informatika.pdf"
+      ],
+      "response_time": 0.0,
+      "metrics": {
+        "token_f1": 0.3414634146341463,
+        "rouge": {
+          "rouge-1": 0.2857142807183674,
+          "rouge-2": 0.12195121453896511,
+          "rouge-l": 0.2857142807183674
+        },
+        "bleu": 0.1370264173745143,
+        "robustness": 0.4334049491655476,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Bagaimana prosedur jika dosen pembimbing saya berhalangan tetap, misalnya karena studi lanjut ke luar negeri?",
+      "expected_answer": "Jika pembimbing berhalangan membimbing lebih dari 4 bulan karena alasan seperti studi lanjut, maka pembimbing tersebut harus mengajukan surat pengunduran diri kepada Koordinator Tugas Akhir agar dapat dicarikan pembimbing pengganti.",
+      "generated_answer": "Jika dosen pembimbing Anda berhalangan tetap, maka Anda harus mengajukan surat pengunduran diri sebagai Pembimbing kepada Koordinator Tugas Akhir.",
+      "category": "tugas_akhir",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Kerja_Praktik.pdf",
+        "Peraturan_Akademik.pdf"
+      ],
+      "response_time": 5.1867289543151855,
+      "metrics": {
+        "token_f1": 0.6037735849056604,
+        "rouge": {
+          "rouge-1": 0.5652173865406428,
+          "rouge-2": 0.2978723356994116,
+          "rouge-l": 0.5652173865406428
+        },
+        "bleu": 0.20138117583217277,
+        "robustness": 0.49761663286004054,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apa saja mata kuliah pilihan wajib bidang Geoinformatika?",
+      "expected_answer": "Mata kuliah pilihan wajib bidang Geoinformatika di Program Studi Informatika UPN Yogyakarta meliputi: Penginderaan Jarak Jauh (3 SKS), Global Positioning System (3 SKS), Aplikasi Perminyakan (3 SKS), Aplikasi Pertambangan (3 SKS), Pemetaan Bawah Permukaan (3 SKS), dan Aplikasi Geofisika (3 SKS).",
+      "generated_answer": "**Mata Kuliah Pilihan Wajib Bidang Geoinformatika**\n\n1.  **Penginderaan Jarak Jauh** - Kode: 123210553, Bobot SKS: 3\n2.  **Global Positioning System** - Kode: 123210563, Bobot SKS: 3\n3.  **Aplikasi Perminyakan** - Kode: 123210573, Bobot SKS: 3\n4.  **Aplikasi Pertambangan** - Kode: 123210583, Bobot SKS: 3\n5.  **Pemetaan Bawah Permukaan** - Kode: 123210593, Bobot SKS: 3\n6.  **Aplikasi Geofisika** - Kode: 123210603, Bobot SKS: 3",
+      "category": "kurikulum",
+      "sources": [
+        "Peraturan_Akademik.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Program_Studi_Informatika.pdf"
+      ],
+      "response_time": 11.71113920211792,
+      "metrics": {
+        "token_f1": 0.4571428571428571,
+        "rouge": {
+          "rouge-1": 0.09230768733727837,
+          "rouge-2": 0.0,
+          "rouge-l": 0.09230768733727837
+        },
+        "bleu": 0.09175442986293493,
+        "robustness": 0.5498501498501498,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Saya ingin melakukan kerja praktik di instansi pemerintah. Apa kriteria minimal instansi yang diperbolehkan?",
+      "expected_answer": "Kriteria minimal untuk instansi pemerintah yang diperbolehkan sebagai tempat Kerja Praktik adalah Dinas dalam Tingkat Kota atau Kabupaten.",
+      "generated_answer": "Kriteria minimal instansi pemerintah yang diperbolehkan adalah Dinas dalam Tingkat Kota/Kabupaten.",
+      "category": "peraturan",
+      "sources": [
+        "Kerja_Praktik.pdf",
+        "Tugas_Akhir.pdf",
+        "Peraturan_Akademik.pdf"
+      ],
+      "response_time": 4.657684564590454,
+      "metrics": {
+        "token_f1": 0.7096774193548387,
+        "rouge": {
+          "rouge-1": 0.6896551677051131,
+          "rouge-2": 0.5185185138545954,
+          "rouge-l": 0.6896551677051131
+        },
+        "bleu": 0.26628862802997866,
+        "robustness": 0.5980434782608696,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Sebutkan dua dosen Informatika yang memiliki gelar Ph.D.",
+      "expected_answer": "Dua dosen di prodi Informatika yang memiliki gelar Ph.D. adalah Andrey Ferriyan, S.T., M.Cs., Ph.D. dan Dhimas Arief Dharmawan, S.T., Ph.D.",
+      "generated_answer": "Dhimas Arief Dharmawan, S.T., Ph.D. dan Andrey Ferriyan, S.T., M.Cs., Ph.D.",
+      "category": "dosen",
+      "sources": [
+        "Tugas_Akhir.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Peraturan_Kemahasiswaan.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf",
+        "Website_Dokumen_Informatika.pdf",
+        "Kerja_Praktik.pdf",
+        "Program_Studi_Informatika.pdf",
+        "Program_Studi_Sistem_Informasi.pdf"
+      ],
+      "response_time": 5.570889949798584,
+      "metrics": {
+        "token_f1": 0.7727272727272727,
+        "rouge": {
+          "rouge-1": 0.7428571381877552,
+          "rouge-2": 0.6842105216620499,
+          "rouge-l": 0.7428571381877552
+        },
+        "bleu": 0.42520007691713846,
+        "robustness": 0.5618705035971223,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apa saja hak saya sebagai mahasiswa terkait pemanfaatan fasilitas kampus?",
+      "expected_answer": "Sebagai mahasiswa, Anda berhak memanfaatkan fasilitas dan sumber daya UPN 'Veteran' Yogyakarta dalam rangka kelancaran proses belajar dan kegiatan akademik sesuai dengan ketentuan yang berlaku.",
+      "generated_answer": "**Hak Mahasiswa dalam Menggunakan Fasilitas Kampus**\n\n1.  Memanfaatkan fasilitas dan sumber daya UPN “Veteran” Yogyakarta dalam rangka kelancaran proses pelajar dan kegiatan akademik sesuai dengan ketentuan yang berlaku.\n2.  Mendapatkan layanan kesehatan.\n\n**Catatan:** Informasi di atas merupakan gambaran umum dari hak mahasiswa terkait pemanfaatan fasilitas kampus, tetapi perlu dipahami bahwa ada beberapa syarat dan ketentuan yang harus dipenuhi sebelum dapat menggunakan fasilitas tersebut.",
+      "category": "peraturan",
+      "sources": [
+        "Peraturan_Kemahasiswaan.pdf",
+        "Kerja_Praktik.pdf",
+        "Peraturan_Akademik.pdf"
+      ],
+      "response_time": 8.96199631690979,
+      "metrics": {
+        "token_f1": 0.4150943396226415,
+        "rouge": {
+          "rouge-1": 0.42499999580000003,
+          "rouge-2": 0.3529411724179931,
+          "rouge-l": 0.42499999580000003
+        },
+        "bleu": 0.20252704908361316,
+        "robustness": 0.35006720430107524,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apa prasyarat SKS yang harus dipenuhi sebelum saya bisa melaksanakan Kerja Praktik?",
+      "expected_answer": "Terdapat dua syarat SKS untuk Kerja Praktik. Untuk bisa melaksanakan KP, mahasiswa harus sudah menempuh minimal 90 SKS. Namun, untuk pengajuan surat permohonan KP ke perusahaan, syaratnya lebih ringan yaitu sudah lulus minimal 70 SKS.",
+      "generated_answer": "Mahasiswa wajib telah menempuh minimal 90 SKS.",
+      "category": "peraturan",
+      "sources": [
+        "Kerja_Praktik.pdf",
+        "Peraturan_Akademik.pdf",
+        "Tugas_Akhir.pdf",
+        "Dosen_dan_Kurikulum_Informatika.pdf"
+      ],
+      "response_time": 4.357624530792236,
+      "metrics": {
+        "token_f1": 0.24489795918367344,
+        "rouge": {
+          "rouge-1": 0.21621621314828346,
+          "rouge-2": 0.14999999745000003,
+          "rouge-l": 0.21621621314828346
+        },
+        "bleu": 0.008745780327605864,
+        "robustness": 0.19022435897435896,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apa saja laboratorium yang ada di program studi Informatika?",
+      "expected_answer": "Program Studi Informatika UPN Yogyakarta memiliki 9 laboratorium, yaitu Lab. Basis Data, Lab. Digital, Lab. Jaringan, Lab. Komputasi, Lab. Multimedia, Lab. Geoinformatika, Lab. Cloud Computing, Lab. Rancang Bangun Perangkat Lunak, dan Lab. Pengembangan dan Pengintegrasian SI.",
+      "generated_answer": "**Laboratorium Program Studi Informatika**\n\n1.  Lab. Basis Data\n2.  Lab. Digital\n3.  Lab. Jaringan\n4.  Lab. Komputasi\n5.  Lab. Multimedia\n6.  Lab. Geoinformatika\n7.  Lab. Cloud Computing\n8.  Lab. Rancang Bangun Perangkat Lunak\n9.  Lab. Pengembangan dan Pengintegrasian SI (Sistem Informasi)",
+      "category": "fasilitas",
+      "sources": [
+        "Dosen_dan_Kurikulum_Informatika.pdf",
+        "Program_Studi_Informatika.pdf",
+        "Website_Dokumen_Informatika.pdf",
+        "Tugas_Akhir.pdf",
+        "Kerja_Praktik.pdf"
+      ],
+      "response_time": 8.404371738433838,
+      "metrics": {
+        "token_f1": 0.7027027027027026,
+        "rouge": {
+          "rouge-1": 0.43333332838333327,
+          "rouge-2": 0.266666661688889,
+          "rouge-l": 0.43333332838333327
+        },
+        "bleu": 0.3654611328747267,
+        "robustness": 0.6599358460304731,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Apa saja kampus yang dimiliki oleh UPN Yogyakarta?",
+      "expected_answer": "UPN  Yogyakarta memiliki 2 kampus: 1) Kampus 1 beralamat di Jl. Padjajaran, Sleman, Yogyakarta, 55283, terdiri dari FEB, FP, dan FTM. 2) Kampus 2 beralamat di Jl. Babarsari 2 Yogyakarta, 55281, terdiri dari FISIP dan FTI (termasuk jurusan Informatika).",
+      "generated_answer": "**Kampus UPN (Universitas Pembangunan Nasional) “Veteran” Yogyakarta memiliki 2 Kampus, yaitu:**\n\n1.  **Kampus 1**\n2.  **Kampus lainnya tidak disebutkan secara spesifik dalam konteks di atas.**",
+      "category": "fasilitas",
+      "sources": [
+        "Peraturan_Akademik.pdf",
+        "Informasi_Umum_UPN.pdf",
+        "Program_Studi_Informatika.pdf",
+        "Informasi_Fakultas_Teknik_Industri.pdf"
+      ],
+      "response_time": 6.261120080947876,
+      "metrics": {
+        "token_f1": 0.35294117647058826,
+        "rouge": {
+          "rouge-1": 0.2307692258357989,
+          "rouge-2": 0.06666666180555592,
+          "rouge-l": 0.2307692258357989
+        },
+        "bleu": 0.06265502530906963,
+        "robustness": 0.4123706004140787,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    },
+    {
+      "query": "Setelah seminar TA selesai, kepada siapa berkas-berkas seperti berita acara dan form revisi diserahkan?",
+      "expected_answer": "Setelah seminar selesai, semua berkas dikumpulkan kepada ketua penguji untuk direkap. Selanjutnya, ketua penguji yang akan menyerahkan berkas-berkas tersebut ke TU jurusan untuk diarsipkan.",
+      "generated_answer": "Ketua penguji.",
+      "category": "tugas_akhir",
+      "sources": [
+        "Tugas_Akhir.pdf"
+      ],
+      "response_time": 4.804547071456909,
+      "metrics": {
+        "token_f1": 0.19354838709677416,
+        "rouge": {
+          "rouge-1": 0.08695652015122875,
+          "rouge-2": 0.0,
+          "rouge-l": 0.08695652015122875
+        },
+        "bleu": 6.391780000963585e-05,
+        "robustness": 0.11352657004830916,
+        "faithfulness": 0.7123015873015872,
+        "answer_relevancy": 0.8437133341616282,
+        "context_precision": 0.86159611991988,
+        "context_recall": 0.8950216450216449
+      }
+    }
+  ]
+}

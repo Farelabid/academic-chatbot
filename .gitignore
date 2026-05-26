@@ -12,7 +12,9 @@ __pycache__/
 # Generated / runtime data
 cache/
 logs/
-evaluation/
+evaluation/*
+!evaluation/latest_results.json
+!evaluation/visualizations/
 simulation_logs/
 
 # ML models (download via save_model.py or setup.py)
